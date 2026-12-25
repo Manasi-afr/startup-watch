@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Made in India startup watch</title>
-<meta name="description" content="Early Indian deep tech startups: what they make, who buys it, who built it, and the one question that will decide each of them.">
+<meta name="claude:search" content="A preview of an index of Indian deep tech startups in AI, space, defence, robotics, chips, energy, EV, materials and health. Visitors pick a sector, search, and open a startup to see what it makes, who buys it, its funding, who built it and one deciding question. White, spacious product-page look. Also a startup tracker or deal watch.">
+<meta name="description" content="Robots, rockets, chips and batteries. Indian deep tech startups, one place to find them.">
 <meta property="og:title" content="Made in India startup watch">
-<meta property="og:description" content="Early Indian deep tech startups, and the one question that will decide each of them.">
+<meta property="og:description" content="Robots, rockets, chips and batteries. Indian deep tech startups, one place to find them.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%231d1d1f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f04a00'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
@@ -16,27 +17,27 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 -apple-sys
 h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.028em;line-height:1.07;text-wrap:balance}h1{font-size:clamp(42px,7.4vw,84px);letter-spacing:-.042em;line-height:1.02}h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:24px;line-height:1.18}h2 span{color:var(--dim)}
 p{margin:0}a{color:inherit}button,input,select{font:inherit;letter-spacing:inherit;color:inherit}button{cursor:pointer;background:none;border:0;padding:0}
 :focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:8px}
-.pill{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500}.pill:disabled{background:var(--soft);color:var(--dim);opacity:.6;cursor:default}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
 <style>
 .nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px)}
 .nav .w{display:flex;align-items:center;gap:26px;height:52px;font-size:14px}.nav b{margin-right:auto;font-size:17px;font-weight:600}.nav a{text-decoration:none;color:var(--dim);line-height:52px}.nav a:hover{color:var(--ink)}@media(max-width:560px){.nav .w{gap:18px}.nav b{font-size:15px}}
-.hero{text-align:center;padding-top:clamp(44px,7vw,92px)}.hero h1{max-width:12ch;margin:auto}.hero p{font-size:clamp(19px,2.2vw,24px);line-height:1.35;color:var(--dim);max-width:32ch;margin:20px auto 26px;text-wrap:balance}
+.hero{text-align:center;padding-top:clamp(44px,7vw,92px)}.hero h1{max-width:12ch;margin:auto}.hero p{font-size:clamp(19px,2.2vw,24px);line-height:1.35;color:var(--dim);max-width:36ch;margin:20px auto 26px;text-wrap:balance}
 .sub{display:inline-flex;align-items:center;min-height:46px;padding:0 14px;color:var(--ac);font-weight:500;text-decoration:none}.sub:hover{text-decoration:underline}
 .hero img{display:block;width:min(1500px,100%);height:auto;margin:clamp(18px,3vw,36px) auto 0;padding-inline:2vw}
 </style>
 <nav class="nav" aria-label="Main"><div class="w"><b>Startup watch</b><a href="#new">New</a><a href="#all">Startups</a><a href="#read">Method</a></div></nav>
-<header class="hero"><div class="w"><h1>India is building the hard stuff.</h1><p>Early deep tech startups, and the one question that will decide each of them.</p><a class="pill" href="#all">See all <span id="ct" style="margin-left:.3em"></span></a> <a class="sub" href="https://madeinotherasia.substack.com/subscribe">Get it by email</a></div>
+<header class="hero"><div class="w"><h1>India is building the hard stuff.</h1><p>Robots, rockets, chips and batteries. <span id="ct"></span>Indian startups, one place to find them.</p><a class="pill" href="#all">See them all</a> <a class="sub" href="https://madeinotherasia.substack.com/subscribe">Get it by email</a></div>
 <picture><source media="(max-width:640px)" srcset="img/linem.webp"><img src="img/line.webp" alt="Battery cells, a chip, a robot arm, a satellite, a drone, an electric motor and a crystal structure standing side by side"></picture></header>
 
 <style>
 .new{padding-block:clamp(70px,9vw,130px) 40px}.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(22px,calc((100vw - 1120px)/2 + 4vw)) 30px;scroll-padding-inline:max(22px,calc((100vw - 1120px)/2 + 4vw));scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
-.tile{flex:0 0 min(330px,80vw);scroll-snap-align:start;background:var(--soft);border-radius:28px;padding:28px 28px 0;text-align:left;display:flex;flex-direction:column;min-height:470px;overflow:hidden}.tile small{color:var(--dim);font-size:14px}.tile h3{font-size:28px;margin:5px 0 8px}.tile img{width:100%;margin-top:auto;aspect-ratio:1;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.tile:hover img{transform:scale(1.03)}
+.tile{flex:0 0 min(330px,80vw);scroll-snap-align:start;background:var(--soft);border-radius:28px;padding:28px 28px 0;text-align:left;display:flex;flex-direction:column;min-height:470px;overflow:hidden}.tile small{color:var(--dim);font-size:14px}.tile h3{font-size:28px;margin:5px 0 8px}.tile img{width:100%;margin-top:auto;aspect-ratio:1;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.2,1)}.tile em{font-style:normal;color:var(--ac);font-weight:500;margin-top:12px}.tile:hover img{transform:scale(1.03)}
 .ar{display:flex;gap:12px;justify-content:flex-end}.ar button{width:44px;height:44px;border-radius:50%;background:var(--soft)}.ar svg{display:block;margin:auto}
 </style>
-<section class="new" id="new"><div class="w"><h2>New rounds. <span>Read past the headline.</span></h2></div><div class="rail" id="rail" tabindex="0" aria-label="New rounds"></div>
+<section class="new" id="new"><div class="w"><h2>Just raised. <span>Here’s what they’re building.</span></h2></div><div class="rail" id="rail" tabindex="0" aria-label="Startups that just raised"></div>
 <div class="w ar"><button id="pv" aria-label="Previous"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 4 6 9l5 5"/></svg></button><button id="nx" aria-label="Next"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m7 4 5 5-5 5"/></svg></button></div></section>
 
 <style>
@@ -48,7 +49,7 @@ p{margin:0}a{color:inherit}button,input,select{font:inherit;letter-spacing:inher
 @media(max-width:700px){.ro{grid-template-columns:minmax(0,1fr) 16px;gap:4px 12px}.ro span{grid-column:1}.ro svg{grid-area:1/2/4/3}}
 </style>
 <section class="all" id="all"><div class="w"><h2>Pick a field. <span>Open a startup.</span></h2><div class="ch" id="ch" role="group" aria-label="Sector"></div>
-<div class="fi"><input id="q" type="search" placeholder="Search a name, product or customer" aria-label="Search"><select id="t" aria-label="Founder type"><option value="">Any founder</option><option value="1">Fresh builders</option><option value="2">Veterans</option><option value="3">Middle experience</option></select><select id="g" aria-label="Stage"><option value="">Any stage</option><option value="pre">Pre-seed</option><option value="seed">Seed</option><option value="prea">Pre-Series A</option><option value="a">Series A</option></select></div>
+<div class="fi"><input id="q" type="search" placeholder="Search a name, product or customer" aria-label="Search"><select id="t" aria-label="Founder type"><option value="">Any founder</option><option value="1">Fresh builders</option><option value="2">Veterans</option><option value="3">Middle experience</option></select><select id="g" aria-label="Stage"><option value="">Any stage</option><option value="pre">Pre-seed</option><option value="seed">Seed</option><option value="prea">Pre-Series A</option><option value="a">Series A</option><option value="b">Series B or later</option></select></div>
 <p id="n" role="status"></p><div id="li"></div><p style="text-align:center;margin-top:30px"><button class="pill" id="mo">Show more</button></p></div></section>
 
 <style>
@@ -61,13 +62,14 @@ p{margin:0}a{color:inherit}button,input,select{font:inherit;letter-spacing:inher
 
 <style>footer{padding-block:56px 70px;font-size:14px;color:var(--dim)}footer .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}footer h3{font-size:14px;letter-spacing:-.01em;color:var(--ink);margin-bottom:8px}footer p+p{margin-top:10px}@media(max-width:760px){footer .w{grid-template-columns:minmax(0,1fr)}}</style>
 <footer><div class="w"><div><h3>Who makes this</h3><p>I’m Manasi Korade. I studied Engineering Physics at IIT Delhi, spent a year at an EV startup, and now work at an electric vehicle technology company. I also write <a href="https://madeinotherasia.substack.com">Made in Other Asia</a>.</p></div>
-<div><h3>How it’s made</h3><p>I research and build this site with AI. Each startup links to its public sources. Most company numbers are the company’s own claims. “Likely” is a reading of the product, not a statement by the company.</p><p>A founder type appears only when a source supports it. Startups close to my employer’s business are left out. This isn’t investment advice. The pictures are illustrations, not the startups’ products.</p></div>
+<div><h3>How it’s made</h3><p>I research and build this site with AI. Each startup links to its public sources. Most company numbers are the company’s own claims. “Likely” is a reading of the product, not a statement by the company.</p><p>A founder type appears only when a source supports it. Companies listed on a stock exchange are left out. Many entries rest on one public list, so check the source before you rely on one. This isn’t investment advice. The pictures are illustrations, not the startups’ products.</p></div>
 <div><h3>Editions</h3><div id="ed"></div><p>Something wrong about your company? Tell me through the Substack and I’ll fix it.</p></div></div></footer>
 
 <style>
 dialog{border:0;padding:0;color:var(--ink);background:var(--bg);width:min(760px,calc(100vw - 24px));max-height:min(88vh,900px);border-radius:30px;overflow:auto}dialog::backdrop{background:rgb(0 0 0/.45)}
 .dt{background:var(--soft);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;padding:20px 20px 20px clamp(24px,5vw,44px)}.dt h2{font-size:clamp(32px,5vw,46px)}.dt p{color:var(--dim);margin-top:8px}.dt img{width:100%;aspect-ratio:1;object-fit:contain}
 .bo{padding:clamp(24px,5vw,44px)}.bo .bq{font-size:clamp(23px,3.4vw,30px);font-weight:600;letter-spacing:-.026em;line-height:1.18;margin-bottom:28px;text-wrap:balance}.bo dl{margin:0}.bo dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}.bo dt{color:var(--dim)}.bo dd{margin:0}@media(max-width:520px){.bo dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.an{margin-bottom:36px}.an h3{font-size:17px;letter-spacing:-.014em;margin-bottom:4px}.an div{padding:16px 0;border-top:1px solid var(--line)}.an div:last-child{background:var(--soft);border:0;border-radius:20px;padding:18px 22px;margin-top:6px}.an div:last-child p{color:var(--dim)}
 #cl{position:sticky;top:14px;float:right;margin:14px 14px 0 -58px;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);z-index:2}#cl svg{display:block;margin:auto}
 </style>
 <dialog id="dg" aria-labelledby="dn"><button id="cl" aria-label="Close"><svg width="16" height="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m3 3 10 10M13 3 3 13"/></svg></button><div id="db"></div></dialog>
@@ -76,13 +78,14 @@ dialog{border:0;padding:0;color:var(--ink);background:var(--bg);width:min(760px,
 <script>
 {
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),A=STARTUPS,K=Object.keys(SECTORS);
-const T={1:'Fresh builders',2:'Veterans',3:'Middle experience'},G={pre:'Pre-seed',seed:'Seed',prea:'Pre-Series A',a:'Series A'},img=s=>`img/${s==='chip'||K.includes(s)?s:'ai'}.webp`;
-$('ct').textContent=A.length+' startups';
+const T={1:'Fresh builders',2:'Veterans',3:'Middle experience'},G={pre:'Pre-seed',seed:'Seed',prea:'Pre-Series A',a:'Series A',b:'Series B or later'},img=s=>`img/${s==='chip'||K.includes(s)?s:'ai'}.webp`;
+$('ct').textContent=A.length+'\u00a0';
+const AN=[['p','The problem'],['c','Product market fit'],['f','Founder market fit'],['m','Market size'],['x','Is there a simpler option?']],an=a=>a?`<section class="an" aria-label="Analysis">${AN.map(([k,t])=>`<div><h3>${t}</h3><p>${E(a[k])}</p></div>`).join('')}<div><h3>Worth going to the numbers?</h3><p>${E(a.v||'Not decided yet.')}</p></div></section>`:'';
 const show=o=>{const r=(k,v)=>v?`<div><dt>${k}</dt><dd>${v}</dd></div>`:'';
- $('db').innerHTML=`<div class="dt"><div><h2 id="dn">${E(o.n)}</h2><p>${E(o.d)}</p></div><img src="${img(o.s)}" alt=""></div><div class="bo"><p class="bq">${E(o.q)}</p><dl>${r('Who buys it',E(o.b))}${r('Funding',E(o.m))}${r('Founders',[E(o.f),E(o.h)].filter(Boolean).join('<br>'))}${r('Founder type',o.t?T[o.t]:'')}${r('Field',SECTORS[o.s])}${r('Sources',o.r.map(x=>`<a href="${E(x[1])}">${E(x[0])}</a>`).join('<br>'))}</dl></div>`;$('dg').showModal();$('dg').scrollTop=0};
+ $('db').innerHTML=`<div class="dt"><div><h2 id="dn">${E(o.n)}</h2><p>${E(o.d)}</p></div><img src="${img(o.s)}" alt=""></div><div class="bo"><p class="bq">${E(o.q)}</p>${an(o.a)}<dl>${r('Who buys it',E(o.b))}${r('Funding',E(o.m))}${r('Founders',[E(o.f),E(o.h)].filter(Boolean).join('<br>'))}${r('Founder type',o.t?T[o.t]:'')}${r('Field',SECTORS[o.s])}${r('Sources',o.r.map(x=>`<a href="${E(x[1])}">${E(x[0])}</a>`).join('<br>'))}</dl></div>`;$('dg').showModal();$('dg').scrollTop=0};
 $('cl').onclick=()=>$('dg').close();$('dg').onclick=e=>{if(e.target===$('dg'))$('dg').close()};
-const key=d=>{const p=d.split(' ');return Date.parse('1 '+p.slice(-2).join(' '))/1e6+(p.length>2?+p[0]:0)},nw=A.filter(o=>o.date).sort((a,b)=>key(b.date)-key(a.date)).slice(0,8);
-$('rail').innerHTML=nw.map(o=>`<button class="tile" data-i="${A.indexOf(o)}"><small>${E(o.date)}</small><h3>${E(o.n)}</h3><p>${E(o.d)}</p><img src="${img(o.s)}" alt="" loading="lazy"></button>`).join('');
+const key=d=>{const p=d.split(' ');return Date.parse('1 '+p.slice(-2).join(' '))/1e6+(p.length>2?+p[0]:0)},nw=A.filter(o=>o.date).sort((a,b)=>key(b.date)-key(a.date)).slice(0,12);
+$('rail').innerHTML=nw.map(o=>`<button class="tile" data-i="${A.indexOf(o)}"><small>${E(o.date)}</small><h3>${E(o.n)}</h3><p>${E(o.d)}</p>${o.a?'<em>Read the analysis</em>':''}<img src="${img(o.s)}" alt="" loading="lazy"></button>`).join('');
 $('rail').onclick=e=>{const b=e.target.closest('button');if(b)show(A[b.dataset.i])};
 const go=d=>$('rail').scrollBy({left:d*350,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$('pv').onclick=()=>go(-1);$('nx').onclick=()=>go(1);
 let sec='',lim=10;
@@ -90,7 +93,7 @@ const ch=()=>$('ch').innerHTML=`<button data-s="" aria-pressed="${!sec}"><i>${A.
 $('ch').onclick=e=>{const b=e.target.closest('button');if(!b)return;sec=b.dataset.s;lim=10;[...$('ch').children].forEach(x=>x.setAttribute('aria-pressed',x===b));draw()};
 function draw(){const q=$('q').value.trim().toLowerCase(),t=$('t').value,g=$('g').value,r=A.filter(o=>(!sec||o.s===sec)&&(!t||o.t===+t)&&(!g||o.g===g)&&(!q||[o.n,o.d,o.b,o.f,o.h].join(' ').toLowerCase().includes(q)));
  $('n').textContent=r.length?`${r.length} startup${r.length>1?'s':''}`+(t?' where a source supports the founder type':''):'Nothing matches. Try another word or clear a filter.';
- $('li').innerHTML=r.slice(0,lim).map(o=>`<button class="ro" data-i="${A.indexOf(o)}"><b>${E(o.n)}</b><span>${E(o.d)}</span><span>${G[o.g]||''}</span><svg width="10" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m2 3 5 5-5 5"/></svg></button>`).join('');$('mo').hidden=r.length<=lim}
+ $('li').innerHTML=r.slice(0,lim).map(o=>`<button class="ro" data-i="${A.indexOf(o)}"><b>${E(o.n)}</b><span>${E(o.d)}</span><span>${G[o.g]||''}</span><svg width="10" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m2 3 5 5-5 5"/></svg></button>`).join('');$('mo').disabled=r.length<=lim}
 $('li').onclick=e=>{const b=e.target.closest('button');if(b)show(A[b.dataset.i])};['q','t','g'].forEach(i=>$(i).addEventListener('input',()=>{lim=10;draw()}));$('mo').onclick=()=>{const n=lim;lim+=30;draw();$('li').children[n]?.focus({preventScroll:true})};draw();
 $('ed').innerHTML=EDITIONS.map(e=>`<p><b>${E(e.date)}</b><br>${E(e.text)}</p>`).join('');
 }

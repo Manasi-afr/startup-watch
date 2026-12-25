@@ -14,7 +14,6 @@ By Manasi Korade, who also writes [Made in Other Asia](https://madeinotherasia.s
 
 - A founder type appears only when a source supports it.
 - "Likely" means the buyer is a reading of the product, not a statement by the company.
-- Startups close to my employer's business are left out.
 - Company numbers are mostly the company's own claims.
 
 ## Built with AI
